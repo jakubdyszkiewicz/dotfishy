@@ -1,0 +1,50 @@
+{
+  "Profiles": [
+    {
+      "Name": "Everforest",
+      "Guid": "dotfishy-everforest",
+      "Use Separate Colors for Light and Dark Mode": false,
+      "Show Mark Indicators": false,
+      "Terminal Type": "xterm-256color",
+      "Use Bold Font": false,
+      "Thin Strokes": 0,
+      "Set Local Environment Vars": false,
+      "Prompt Before Closing 2": false,
+      "Jobs to Ignore": ["rlogin", "ssh", "slogin", "telnet"],
+      "Ansi 0 Color": {"Red Component": 0.4784, "Green Component": 0.5176, "Blue Component": 0.4706, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Ansi 1 Color": {"Red Component": 0.902, "Green Component": 0.4941, "Blue Component": 0.502, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Ansi 10 Color": {"Red Component": 0.5529, "Green Component": 0.6314, "Blue Component": 0.0039, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Ansi 11 Color": {"Red Component": 0.8745, "Green Component": 0.6275, "Blue Component": 0.0, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Ansi 12 Color": {"Red Component": 0.2275, "Green Component": 0.5804, "Blue Component": 0.7725, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Ansi 13 Color": {"Red Component": 0.8745, "Green Component": 0.4118, "Blue Component": 0.7294, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Ansi 14 Color": {"Red Component": 0.2078, "Green Component": 0.6549, "Blue Component": 0.4863, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Ansi 15 Color": {"Red Component": 1.0, "Green Component": 0.9843, "Blue Component": 0.9373, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Ansi 2 Color": {"Red Component": 0.6549, "Green Component": 0.7529, "Blue Component": 0.502, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Ansi 3 Color": {"Red Component": 0.8588, "Green Component": 0.7373, "Blue Component": 0.498, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Ansi 4 Color": {"Red Component": 0.498, "Green Component": 0.7333, "Blue Component": 0.702, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Ansi 5 Color": {"Red Component": 0.8392, "Green Component": 0.6, "Blue Component": 0.7137, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Ansi 6 Color": {"Red Component": 0.5137, "Green Component": 0.7529, "Blue Component": 0.5725, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Ansi 7 Color": {"Red Component": 0.949, "Green Component": 0.9373, "Blue Component": 0.8745, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Ansi 8 Color": {"Red Component": 0.651, "Green Component": 0.6902, "Blue Component": 0.6275, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Ansi 9 Color": {"Red Component": 0.9725, "Green Component": 0.3333, "Blue Component": 0.3216, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Background Color": {"Red Component": 0.1176, "Green Component": 0.1373, "Blue Component": 0.149, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Badge Color": {"Red Component": 0.902, "Green Component": 0.5961, "Blue Component": 0.4588, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Bold Color": {"Red Component": 0.8588, "Green Component": 0.7373, "Blue Component": 0.498, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Cursor Color": {"Red Component": 0.902, "Green Component": 0.5961, "Blue Component": 0.4588, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Cursor Guide Color": {"Red Component": 0.1804, "Green Component": 0.2196, "Blue Component": 0.2353, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Cursor Text Color": {"Red Component": 0.298, "Green Component": 0.2157, "Blue Component": 0.2627, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Foreground Color": {"Red Component": 0.8275, "Green Component": 0.7765, "Blue Component": 0.6667, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Link Color": {"Red Component": 0.498, "Green Component": 0.7333, "Blue Component": 0.702, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Match Background Color": {"Red Component": 0.997, "Green Component": 0.986, "Blue Component": 0.3212, "Alpha Component": 1.0, "Color Space": "P3"},
+      "Selected Text Color": {"Red Component": 0.8275, "Green Component": 0.7765, "Blue Component": 0.6667, "Alpha Component": 1.0, "Color Space": "sRGB"},
+      "Selection Color": {"Red Component": 0.298, "Green Component": 0.2157, "Blue Component": 0.2627, "Alpha Component": 1.0, "Color Space": "sRGB"}
+    },
+    {
+      "Name": "tmux",
+      "Guid": "dotfishy-tmux",
+      "Dynamic Profile Parent Name": "Everforest",
+      "Title Components": 1,
+      "Icon": 0
+    }
+  ]
+}

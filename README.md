@@ -43,7 +43,7 @@ Before wiping your Mac, check those:
 6. Run `cd ~/.dotfishy && ./install.sh` to start installation
 
 #### Extra steps
-* iTerm - Go to `General` -> `Preferences` -> `Load preferences from custom folder` -> pick `iterm` (cmd+shift+dot to show hidden files)
+* iTerm - nothing to do; quit iTerm before `mise bootstrap` so it doesn't overwrite the defaults on exit
 * Chrome - cVim options https://gist.github.com/jakubdyszkiewicz/f6bbb523c7e383525afa276f9f060680
 * Setup IntelliJ settings sync
 * Switch Spotlight to Raycast and import the settings
@@ -87,7 +87,8 @@ installs the apt packages (with sudo), links the dotfiles, installs the tools an
 * Various modifications.
 
 ### iTerm
-* Everforest Dark colors
+* Everforest Dark colors in a [Dynamic Profile](https://iterm2.com/documentation-dynamic-profiles.html) (`iterm/profiles.json`), only the keys that differ from iTerm defaults
+* Global settings as `defaults` in `mise/config.macos.toml`
 
 ### Karabiner-Elements
 * Change Caps Lock to Hyper key

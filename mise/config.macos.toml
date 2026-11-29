@@ -7,6 +7,7 @@ login_shell = "/opt/homebrew/bin/fish"
 "~/.hammerspoon" = "~/.dotfishy/hammerspoon"
 "~/.config/karabiner" = "~/.dotfishy/karabiner"
 "~/Library/Application Support/Code/User/settings.json" = "~/.dotfishy/vscode/settings.json"
+"~/Library/Application Support/iTerm2/DynamicProfiles/dotfishy.json" = "~/.dotfishy/iterm/profiles.json"
 
 [bootstrap.settings.macos.defaults."com.apple.dock"]
 tilesize = 42.0
@@ -16,6 +17,15 @@ CGFontRenderingFontSmoothingDisabled = false
 
 [bootstrap.settings.macos.defaults."com.apple.finder"]
 WarnOnEmptyTrash = false
+
+[bootstrap.settings.macos.defaults."com.googlecode.iterm2"]
+LoadPrefsFromCustomFolder = false
+"Default Bookmark Guid" = "dotfishy-everforest"
+ClosingTmuxTabKillsTmuxWindows = true # don't ask what to do on tmux tab close
+ClosingTmuxTabKillsTmuxWindows_selection = 1 # kill tmux session on tab close
+OpenTmuxWindowsIn = 2 # open tmux tabs in the attaching window
+TabStyleWithAutomaticOption = 5 # minimal theme where the tab bar blends into the terminal background
+ClickToSelectCommand = false # do not highlight command on click
 
 [bootstrap.hooks]
 post-defaults = "killall Dock || true"
