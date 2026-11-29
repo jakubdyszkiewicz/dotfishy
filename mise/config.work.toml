@@ -1,3 +1,15 @@
 # # Profile for work Macbook
 
 [bootstrap.packages]
+"brew:awscli" = "latest"
+"brew:kafkactl" = "latest"
+"brew:kcat" = "latest"
+"brew:k9s" = "latest"
+"brew:saml2aws" = "latest"
+"brew-cask:1password-cli" = "latest"
+"brew-cask:anomalyco/tap/hex" = "latest"
+"brew-cask:gcloud-cli" = "latest"
+"brew-cask:wireshark-app" = "latest"
+"mas:1319778037" = "latest" # iStat Menus - it's not available in App Store anymore, find a replacement
+"mas:409203825" = "latest" # Numbers
+"mas:409201541" = "latest" # Pages
