@@ -1,0 +1,5 @@
+# Make zsh (Apple Terminal, scripts, daemons spawned via zsh) brew- and mise-aware.
+# brew first so mise shims end up ahead of brew on PATH.
+eval "$(/opt/homebrew/bin/brew shellenv zsh)"
+# --shims also works in non-interactive shells.
+eval "$(/opt/homebrew/bin/mise activate zsh --shims)"
