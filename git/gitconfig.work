@@ -1,0 +1,12 @@
+[include]
+    path = ~/.dotfishy/git/gitconfig
+[user]
+    signingkey = ~/.ssh/id_rsa.pub
+[gpg]
+    format = ssh
+[commit]
+    gpgsign = true
+[tag]
+    gpgsign = true
+[gpg "ssh"]
+    allowedSignersFile = ~/.config/git/allowed_signers

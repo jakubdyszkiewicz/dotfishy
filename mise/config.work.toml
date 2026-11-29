@@ -1,5 +1,8 @@
 # # Profile for work Macbook
 
+[dotfiles]
+"~/.gitconfig" = "~/.dotfishy/git/gitconfig.work"
+
 [bootstrap.packages]
 "brew:awscli" = "latest"
 "brew:kafkactl" = "latest"
