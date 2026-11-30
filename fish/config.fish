@@ -22,9 +22,8 @@ if test -f $profile_file
     end
 end
 
-# Rancher Desktop (Mac only). It rewrites the lines between its markers; keep them inside the if.
+# Rancher Desktop (Mac only). Set its "PATH Management" to Manual, so it does not
+# write its own block here with a fixed /Users/<name> path.
 if test (uname) = Darwin
-### MANAGED BY RANCHER DESKTOP START (DO NOT EDIT)
-set --export --prepend PATH "/Users/jakub/.rd/bin"
-### MANAGED BY RANCHER DESKTOP END (DO NOT EDIT)
+    fish_add_path --prepend $HOME/.rd/bin
 end
