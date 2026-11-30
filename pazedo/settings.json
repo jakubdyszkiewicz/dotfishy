@@ -1,0 +1,251 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "edit_predictions": {
+    "provider": "none",
+    "button": false
+  },
+  "paseo": {
+  "dock": "right",
+  "daemons": [
+      {
+        "name": "macbook",
+        "endpoint": "127.0.0.1:6767"
+      },
+      {
+        "name": "cupboard",
+        "endpoint": "100.91.124.88:6767",
+        "ssh": "jakub@cupboard.local"
+      },
+      {
+        "name": "ant-dev",
+        "endpoint": "100.115.153.105:6767",
+        "ssh": "root@ant-dev.tail26bce.ts.net"
+      }
+    ]
+},
+
+	"lsp_results_location": "picker",
+	"inlay_hints": {
+		"show_parameter_hints": true,
+		"show_value_hints":     true,
+		"show_background":      false,
+		"enabled":              false,
+	},
+	"title_bar": {
+		"show_menus":              false,
+		"show_branch_status_icon": true,
+	},
+	"status_bar": {
+		"show_active_file": true,
+	},
+	"which_key": {
+		"enabled": true,
+	},
+	"git": {
+		"diff_base": "head",
+	},
+	"buffer_font_size":          11.0,
+	"diff_view_style":           "unified",
+	"cli_default_open_behavior": "new_window",
+	"outline_panel": {
+		"dock": "left",
+	},
+	"collaboration_panel": {
+		"dock": "left",
+	},
+	"agent": {
+		"expand_terminal_card": false,
+		"dock":             "right",
+		"favorite_models":  [],
+		"model_parameters": [],
+	},
+	"use_system_window_tabs": false,
+	"autosave":               "on_focus_change",
+	"ssh_connections": [
+		{
+			"host":     "ant-dev.tail26bce.ts.net",
+			"username": "root",
+			"args":     [],
+			"projects": [
+				{
+					"paths": [
+						"/root/dev/bubblewrap",
+					],
+				},
+				{
+					"paths": [
+						"/root/dev/kroczek",
+					],
+				},
+				{
+					"paths": [
+						"/root/dev/tergeo",
+					],
+				},
+			],
+		},
+		{
+			"host":     "ant-dev",
+			"username": "root",
+			"args":     [],
+			"projects": [],
+		},
+	],
+	"git_panel": {
+		"entry_primary_click_action": "file_diff",
+		"collapse_untracked_diff":    false,
+		"file_icons":                 true,
+		"tree_view":                  false,
+		"dock":                       "left",
+		"button":                     true,
+	},
+	"ui_font_weight": 400.0,
+	"file_finder": {
+		"file_icons": true,
+	},
+	"agent_servers": {
+		"codex-acp": {
+			"default_config_options": {
+				"model":            "gpt-6.1-sol",
+				"reasoning_effort": "medium",
+			},
+			"type": "registry",
+		},
+		"opencode": {
+			"favorite_config_option_values": {
+				"model": [
+					"opencode-go/glm-5.3-flash",
+				],
+			},
+			"default_config_options": {
+				"effort": "high",
+				"model":  "opencode-go/glm-5.3-flash",
+			},
+			"favorite_models": [
+				"openai/gpt-5.3-codex",
+				"synthetic/hf:moonshotai/Kimi-K2.5",
+			],
+			"type": "registry",
+		},
+		"OpenCode (isodev)": {
+			"args":    ["int", "zed", "acp"],
+			"command": "/Users/jakub/.local/bin/isodev",
+			"type":    "custom",
+		},
+		"Codex (isodev)": {
+			"args":    ["int", "zed", "acp", "--agent", "codex"],
+			"command": "/Users/jakub/.local/bin/isodev",
+			"type":    "custom",
+		},
+	},
+	"ui_font_family": ".SystemUIFont",
+	"tab_bar": {
+		"show": true,
+	},
+	"buffer_font_family": "Menlo",
+	"terminal": {
+		"show_count_badge": false,
+		"font_family":      "Monaco",
+		"font_size":        12,
+	},
+	"preview_tabs": {
+		"enabled": true,
+	},
+	"project_panel": {
+		"git_status_indicator": true,
+		"diagnostic_badges":    false,
+		"dock":                 "left",
+		"bold_folder_labels":   false,
+		"indent_size":          16.0,
+		"file_icons":           true,
+		"hide_root":            false,
+		"entry_spacing":        "comfortable",
+		"indent_guides": {
+			"show": "never",
+		},
+	},
+	"icon_theme": {
+		"mode":  "dark",
+		"light": "JetBrains New UI Icons (Light)",
+		"dark":  "Zed (Default)",
+	},
+	"telemetry": {
+		"diagnostics": true,
+		"metrics":     true,
+	},
+	"base_keymap":  "JetBrains",
+	"ui_font_size": 14.0,
+	"theme": {
+		"mode":  "dark",
+		"light": "Everforest Light Medium (regular)",
+		"dark":  "Everforest Dark Medium (regular)",
+	},
+	"theme_overrides": {
+		"Solarized Light": {
+			"panel.background":            "#fcfcfd",
+			"surface.background":          "#f8f9fb",
+			"elevated_surface.background": "#fbfcfd",
+			"element.background":          "#f4f6f8",
+			"element.hover":               "#eef2f6",
+			"element.active":              "#e7edf4",
+			"element.selected":            "#e3e9f1",
+
+			"background":              "#f1f3f6",
+			"title_bar.background":    "#f1f3f6",
+			"status_bar.background":   "#f1f3f6",
+			"tab_bar.background":      "#f1f3f6",
+			"tab.inactive_background": "#f1f3f6",
+			"tab.active_background":   "#ffffff",
+			"toolbar.background":      "#f8f9fb",
+
+			"border":         "#d9dee6",
+			"border.variant": "#e8ebf0",
+
+			"text":       "#2f3338",
+			"text.muted": "#5f6670",
+			"icon":       "#4b5561",
+			"icon.muted": "#6b7280",
+
+			"ghost_element.background": "#f4f6f8",
+			"ghost_element.hover":      "#eef2f6",
+			"ghost_element.active":     "#e7edf4",
+			"ghost_element.selected":   "#e3e9f1",
+
+			"text.accent": "#4b5561",
+			"icon.accent": "#4b5561",
+
+			// "modified": "#6b7280",
+			// "modified.background": "#eef2f6",
+			// "modified.border": "#d9dee6",
+
+			"warning":            "#6b7280",
+			"warning.background": "#eef2f6",
+			"warning.border":     "#d9dee6",
+
+			// "conflict": "#6b7280",
+			// "conflict.background": "#eef2f6",
+			// "conflict.border": "#d9dee6",
+
+			"info":            "#5f6670",
+			"info.background": "#eef2f6",
+			"info.border":     "#d9dee6",
+
+			// "created": "#5f6670",
+			// "created.background": "#eef2f6",
+			// "created.border": "#d9dee6",
+
+			"success":            "#5f6670",
+			"success.background": "#eef2f6",
+			"success.border":     "#d9dee6",
+
+			"editor.subheader.background": "#f8f9fb",
+		},
+	},
+}

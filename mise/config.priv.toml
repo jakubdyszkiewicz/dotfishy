@@ -1,5 +1,8 @@
 # Profile for private Macbook
 
+[dotfiles]
+"~/.config/pazedo/settings.json" = "~/.dotfishy/pazedo/settings.json"
+
 [bootstrap.hooks]
 # mise does not manage `brew services`
 post-packages = "brew services start syncthing || true"

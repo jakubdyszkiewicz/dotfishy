@@ -1,0 +1,433 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+  {
+    "context": "Workspace",
+    "bindings": {}
+  },
+  {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {}
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "cmd-2": "paseo_panel::ToggleFocus"
+    }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "cmd-shift-p": [
+        "projects::OpenRecent",
+        {
+          "create_new_window": false
+        }
+      ]
+    }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-alt-=": [
+        "zed::IncreaseBufferFontSize",
+        {
+          "persist": false
+        }
+      ],
+      "ctrl-alt-+": [
+        "zed::IncreaseBufferFontSize",
+        {
+          "persist": true
+        }
+      ],
+      "ctrl-alt--": [
+        "zed::DecreaseBufferFontSize",
+        {
+          "persist": true
+        }
+      ],
+      "ctrl-alt-0": [
+        "zed::ResetBufferFontSize",
+        {
+          "persist": true
+        }
+      ]
+    }
+  },
+  {
+    "context": "!ContextEditor > (Editor && mode == full)",
+    "bindings": {
+      "cmd-!": "pane::RevealInProjectPanel"
+    }
+  },
+  {
+    "bindings": {
+      "cmd-shift-enter": "workspace::ToggleZoom"
+    }
+  },
+  {
+    "unbind": {
+      "shift-escape": "workspace::ToggleZoom"
+    }
+  },
+  {
+    "context": "GitPanel",
+    "bindings": {
+      "cmd-@": "git_panel::ActivateHistoryTab"
+    }
+  },
+  {
+    "context": "GitPanel",
+    "unbind": {
+      "cmd-2": "git_panel::ActivateHistoryTab"
+    }
+  },
+  {
+    "context": "GitPanel",
+    "bindings": {
+      "cmd-!": "git_panel::ActivateChangesTab"
+    }
+  },
+  {
+    "context": "GitPanel",
+    "unbind": {
+      "cmd-1": "git_panel::ActivateChangesTab"
+    }
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "ctrl->": [
+        "zed::IncreaseBufferFontSize",
+        {
+          "persist": true
+        }
+      ]
+    }
+  },
+  {
+    "unbind": {
+      "cmd-+": [
+        "zed::IncreaseBufferFontSize",
+        {
+          "persist": false
+        }
+      ]
+    }
+  },
+  {
+    "unbind": {
+      "cmd-=": [
+        "zed::IncreaseBufferFontSize",
+        {
+          "persist": false
+        }
+      ]
+    }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "cmd-=": "editor::UnfoldLines"
+    }
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "cmd-+": "editor::UnfoldLines"
+    }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "cmd-+": [
+        "workspace::IncreaseActiveDockSize",
+        {
+          "px": 0
+        }
+      ]
+    }
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "ctrl-alt-=": [
+        "workspace::IncreaseActiveDockSize",
+        {
+          "px": 0
+        }
+      ]
+    }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "cmd-_": [
+        "workspace::DecreaseActiveDockSize",
+        {
+          "px": 0
+        }
+      ]
+    }
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "ctrl-alt--": [
+        "workspace::DecreaseActiveDockSize",
+        {
+          "px": 0
+        }
+      ]
+    }
+  },
+  {
+    "context": "Dock || Workspace || OutlinePanel || ProjectPanel || CollabPanel || AgentPanel > Editor || AcpThread > Editor || ThreadsSidebar",
+    "bindings": {
+      "escape": "editor::ToggleFocus"
+    }
+  },
+  {
+    "context": "PaseoPanel",
+    "bindings": {
+      "cmd-2": "workspace::CloseActiveDock"
+    }
+  },
+  {
+    "context": "ProjectPanel && not_editing",
+    "bindings": {
+      "enter": "project_panel::OpenPermanent"
+    }
+  },
+  {
+    "context": "GitPanel && ChangesList",
+    "bindings": {
+      "cmd-d": "menu::SecondaryConfirm"
+    }
+  },
+  {
+    "context": "BufferSearchBar > Editor",
+    "bindings": {
+      "shift-enter": "search::SelectPreviousMatch"
+    }
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "cmd-9": [
+        "workspace::ActivatePane",
+        8
+      ]
+    }
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "cmd-9": [
+        "workspace::ActivatePane",
+        8
+      ]
+    }
+  },
+  {
+    "bindings": {
+      "cmd-9": "git_panel::ToggleFocus"
+    }
+  },
+  {
+    "unbind": {
+      "cmd-0": [
+        "zed::ResetBufferFontSize",
+        {
+          "persist": false
+        }
+      ]
+    }
+  },
+  {
+    "unbind": {
+      "cmd-0": "git_panel::ToggleFocus"
+    }
+  },
+  {
+    "context": "GitPanel",
+    "bindings": {
+      "cmd-9": "workspace::CloseActiveDock"
+    }
+  },
+  {
+    "context": "GitPanel",
+    "unbind": {
+      "cmd-0": "workspace::CloseActiveDock"
+    }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "cmd-0": "multi_workspace::FocusWorkspaceSidebar"
+    }
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "alt-cmd-;": "multi_workspace::FocusWorkspaceSidebar"
+    }
+  },
+  {
+    "unbind": {
+      "cmd-0": [
+        "zed::ResetBufferFontSize",
+        {
+          "persist": false
+        }
+      ]
+    }
+  },
+  {
+    "context": "PaseoSidebar",
+    "bindings": {
+      "cmd-0": "multi_workspace::CloseWorkspaceSidebar"
+    }
+  },
+  {
+    "context": "Editor && edit_prediction",
+    "unbind": {
+      "ctrl-cmd-down": "editor::AcceptNextLineEditPrediction"
+    }
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "ctrl-cmd-down": "editor::SelectNextSyntaxNode"
+    }
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "ctrl-cmd-up": "editor::SelectPreviousSyntaxNode"
+    }
+  },
+  {
+    "bindings": {
+      "ctrl-cmd-down": "multi_workspace::NextThread"
+    }
+  },
+  {
+    "bindings": {
+      "ctrl-cmd-up": "multi_workspace::PreviousThread"
+    }
+  },
+  {
+    "context": "AcpThread",
+    "unbind": {
+      "alt-tab": "agent::CycleFavoriteModels"
+    }
+  },
+  {
+    "context": "AcpThread > Editor",
+    "unbind": {
+      "alt-tab": "agent::CycleFavoriteModels"
+    }
+  },
+  {
+    "context": "InlineAssistant > Editor",
+    "unbind": {
+      "alt-tab": "agent::CycleFavoriteModels"
+    }
+  },
+  {
+    "context": "Editor && edit_prediction",
+    "unbind": {
+      "alt-tab": "editor::AcceptEditPrediction"
+    }
+  },
+  {
+    "context": "Editor && mode == full && edit_prediction",
+    "unbind": {
+      "alt-tab": "editor::NextEditPrediction"
+    }
+  },
+  {
+    "context": "Editor && !edit_prediction",
+    "unbind": {
+      "alt-tab": "editor::ShowEditPrediction"
+    }
+  },
+  {
+    "context": "CommitEditor > Editor",
+    "unbind": {
+      "alt-tab": "git::GenerateCommitMessage"
+    }
+  },
+  {
+    "context": "GitCommit > Editor && mode == auto_height",
+    "unbind": {
+      "alt-tab": "git::GenerateCommitMessage"
+    }
+  },
+  {
+    "context": "Onboarding",
+    "unbind": {
+      "alt-tab": "onboarding::SignIn"
+    }
+  },
+  {
+    "context": "ThreadSwitcher",
+    "unbind": {
+      "ctrl-tab": "agents_sidebar::ToggleThreadSwitcher"
+    }
+  },
+  {
+    "bindings": {
+      "alt-tab": "agents_sidebar::ToggleThreadSwitcher"
+    }
+  },
+  {
+    "context": "AgentPanel",
+    "unbind": {
+      "ctrl-tab": "agents_sidebar::ToggleThreadSwitcher"
+    }
+  },
+  {
+    "context": "ThreadsSidebar",
+    "unbind": {
+      "ctrl-tab": "agents_sidebar::ToggleThreadSwitcher"
+    }
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "alt-cmd-j": "multi_workspace::ToggleWorkspaceSidebar"
+    }
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "ctrl-shift-p": "editor::SelectUp"
+    }
+  },
+  {
+    "context": "Editor && mode == full",
+    "bindings": {
+      "ctrl-shift-p": "editor::Hover"
+    }
+  },
+  {
+    "context": "Editor && mode == full",
+    "unbind": {
+      "cmd-j": "editor::Hover"
+    }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "cmd-)": "paseo_sidebar::RevealActiveWorkspace"
+    }
+  }
+]

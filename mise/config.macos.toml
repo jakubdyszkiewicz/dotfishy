@@ -9,6 +9,8 @@ login_shell = "/opt/homebrew/bin/fish"
 "~/.config/karabiner" = "~/.dotfishy/karabiner"
 "~/Library/Application Support/Code/User/settings.json" = "~/.dotfishy/vscode/settings.json"
 "~/Library/Application Support/iTerm2/DynamicProfiles/dotfishy.json" = "~/.dotfishy/iterm/profiles.json"
+"~/.config/pazedo/keymap.json" = "~/.dotfishy/pazedo/keymap.json"
+"~/.config/pazedo/tasks.json" = "~/.dotfishy/pazedo/tasks.json"
 
 [bootstrap.settings.macos.defaults."com.apple.dock"]
 tilesize = 42.0

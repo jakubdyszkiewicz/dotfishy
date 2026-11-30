@@ -2,6 +2,7 @@
 
 [dotfiles]
 "~/.gitconfig" = "~/.dotfishy/git/gitconfig.work"
+"~/.config/pazedo/settings.json" = "~/.dotfishy/pazedo/settings.work.json"
 
 [bootstrap.packages]
 "brew:awscli" = "latest"

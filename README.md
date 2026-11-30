@@ -95,6 +95,11 @@ installs the apt packages (with sudo), links the dotfiles, installs the tools an
 * Change Tilde to left upper corner on non-us Mac keyboards
 * Fn + h/j/k/l - navigate mouse, Fn + u/i to scroll
 
+### Pazedo
+* `keymap.json` and `tasks.json` shared by all Macs
+* `settings.json` (priv) and `settings.work.json` (work), linked per role, so daemons, SSH hosts etc. can differ per machine
+* Project-specific settings (e.g. gopls cache) go in the project's `.zed/settings.json`, not here
+
 ### MacOs
 * `[bootstrap.settings.macos]` in `mise/config.toml`.
 
