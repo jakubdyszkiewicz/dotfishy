@@ -41,7 +41,7 @@
 	"git": {
 		"diff_base": "head",
 	},
-	"buffer_font_size":          11.0,
+	"buffer_font_size":          14.0,
 	"diff_view_style":           "unified",
 	"cli_default_open_behavior": "new_window",
 	"outline_panel": {
@@ -105,7 +105,6 @@
 			"type":    "custom",
 		},
 	},
-	"ui_font_family": ".SystemUIFont",
 	"tab_bar": {
 		"show": true,
 	},
@@ -113,7 +112,7 @@
 	"terminal": {
 		"show_count_badge": false,
 		"font_family":      "Monaco",
-		"font_size":        12,
+		"font_size":        12.0,
 	},
 	"preview_tabs": {
 		"enabled": true,
@@ -141,7 +140,7 @@
 		"metrics":     true,
 	},
 	"base_keymap":  "JetBrains",
-	"ui_font_size": 14.0,
+	"ui_font_size": 16.0,
 	"theme": {
 		"mode":  "dark",
 		"light": "Everforest Light Medium (regular)",
