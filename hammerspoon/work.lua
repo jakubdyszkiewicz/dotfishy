@@ -10,12 +10,13 @@ appMaps = {
 	v = 'Visual Studio Code',
 	a = 'Discord',
 	s = 'Slack',
-	e = 'Goland',
+	e = 'Pazedo',
 	r = 'ForkLift',
 	d = 'iTerm',
 	b = 'Bear',
 	z = 'Spotify',
 	t = 'Things3',
+    p = 'Paseo',
   	x = 'Calendar'
 }
 hyperApps(appMaps)
