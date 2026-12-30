@@ -1,13 +1,13 @@
 # Profile for machines (macs or linux) used for development
 [tools]
-go = "1.27.3"
-node = "24.22.1"
-java = "temurin-27.0.1.1+4"
-rust = "1.100.0"
-cmake = "4.5.1"
-opencode = "2.3.2"
+go = "latest"
+node = "latest"
+java = "latest"
+rust = "latest"
+cmake = "latest"
+opencode = "latest"
 claude-code = "latest"
-codex = "0.177.3"
+codex = "latest"
 
 [bootstrap.packages]
 "apt:build-essential" = { os = "linux" } # Macs get compilers from the Xcode tools
