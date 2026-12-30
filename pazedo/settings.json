@@ -49,7 +49,8 @@
 		"enabled": true,
 	},
 	"git": {
-		"diff_base": "head",
+		"date_format": "locale",
+  "diff_base": "head",
 	},
 	"buffer_font_size":          11.0,
 	"diff_view_style":           "unified",
@@ -99,7 +100,8 @@
 		},
 	],
 	"git_panel": {
-		"entry_primary_click_action": "file_diff",
+		"folder_indicator": "icon",
+  "entry_primary_click_action": "file_diff",
 		"collapse_untracked_diff":    false,
 		"file_icons":                 true,
 		"tree_view":                  false,

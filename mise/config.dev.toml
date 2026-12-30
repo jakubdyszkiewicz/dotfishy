@@ -6,8 +6,8 @@ java = "temurin-27.0.1.1+4"
 rust = "1.100.0"
 cmake = "4.5.1"
 opencode = "2.3.2"
-claude-code = "2.1.323"
-codex = "0.171.0"
+claude-code = "latest"
+codex = "0.177.3"
 
 [bootstrap.packages]
 "apt:build-essential" = { os = "linux" } # Macs get compilers from the Xcode tools
